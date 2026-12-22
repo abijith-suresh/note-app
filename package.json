@@ -14,7 +14,7 @@
     "lint:fix": "biome lint --write .",
     "format": "biome format --write .",
     "format:check": "biome format .",
-    "verify": "bun run typecheck && bun run typecheck:node && bun run lint && bun run format:check",
+    "verify": "bun run typecheck && bun run typecheck:node && bun run lint && bun run format:check && bun run build",
     "prepare": "husky"
   },
   "dependencies": {
